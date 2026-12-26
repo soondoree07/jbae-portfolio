@@ -5,7 +5,7 @@ type: 수정
 name: 함께날다 빼기
 branch: claude/1226-remove-fly-together
 port: 4107
-status: 진행 중
+status: 완료
 created: 2026-12-26
 ---
 
